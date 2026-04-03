@@ -6,32 +6,204 @@
       name="viewport"
       content="width=device-width, initial-scale=1.0, maximum-scale=1.0"
     />
-    <title>0306</title>
 
-    <!-- Open Graph -->
-    <meta property="og:title" content="0306 行程" />
-    <meta
-      property="og:description"
-      content="台電大樓站 → 古亭花海 → 赤神豬排 → 椰林大道 → 醉月湖 → 118巷 → 科技大樓站"
-    />
-    <meta property="og:type" content="website" />
-    <meta
-      property="og:image"
-      content="https://lh3.googleusercontent.com/place-photos/AL8-SNGEUQwYDQdRMnTHoChn2IhDrVqUSwSPBEUqPz2ZodH468dEHm2r1m28zsS-mlYy013OU0XIrbtJhFg0Dosaonb9hb22GuSJwnDm-cw-BlshF9yLJ_PXOzVDaKCFPD0XqTH4zrKr2qSlhqkWffs=s1200-w1200-h630"
-    />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="0306 行程" />
-    <meta
-      name="twitter:description"
-      content="台電大樓站 → 古亭花海 → 赤神豬排 → 椰林大道 → 醉月湖 → 118巷 → 科技大樓站"
-    />
-    <meta
-      name="twitter:image"
-      content="https://lh3.googleusercontent.com/place-photos/AL8-SNGEUQwYDQdRMnTHoChn2IhDrVqUSwSPBEUqPz2ZodH468dEHm2r1m28zsS-mlYy013OU0XIrbtJhFg0Dosaonb9hb22GuSJwnDm-cw-BlshF9yLJ_PXOzVDaKCFPD0XqTH4zrKr2qSlhqkWffs=s1200-w1200-h630"
-    />
-    <!-- /Open Graph -->
+    <script>
+      const CONFIG = {
+        title: "0404",
+        titleAccent: "04",
+        // ogDescription:"台電大樓站 → 古亭花海 → 赤神豬排 → 椰林大道 → 醉月湖 → 118巷 → 科技大樓站",
+        ogImage:
+          "https://lh3.googleusercontent.com/place-photos/AL8-SNGEUQwYDQdRMnTHoChn2IhDrVqUSwSPBEUqPz2ZodH468dEHm2r1m28zsS-mlYy013OU0XIrbtJhFg0Dosaonb9hb22GuSJwnDm-cw-BlshF9yLJ_PXOzVDaKCFPD0XqTH4zrKr2qSlhqkWffs=s1200-w1200-h630",
+
+        mapCenter: [25.02, 121.534],
+        mapZoom: 14,
+
+        modes: [
+          {
+            key: "sunny",
+            label: "☀ 晴天",
+            lineColor: "#c9943a",
+            notice: "",
+          },
+          // {
+          //   key: "rain",
+          //   label: "⛆ 雨天",
+          //   lineColor: "#3d75a8",
+          //   notice: "☔ 雨天版 — 直接 18:00 赤神豬排集合",
+          //   accent: { bg: "#e8f2fb", text: "#2d6fa3" },
+          // },
+        ],
+
+        stops: [
+          {
+            name: "五之神製作所 台灣",
+            lat: 25.04219,
+            lng: 121.56314,
+            color: "#b85a48",
+            time: "11:30",
+            note: "10:40發號碼牌, 市政府站1號出口",
+            emoji: "🍜",
+            thumb:
+              "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo2VYbC3Txn0tSwOBr3X-DnQgfa7-mCaFlzA&s",
+            gmaps:
+              "https://maps.google.com/?cid=11001966969690178252&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQ",
+          },
+          {
+            name: "wataru",
+            lat: 25.04311,
+            lng: 121.5636,
+            color: "#4a7c58",
+            note: "抹茶&焙茶",
+            emoji: "🍵",
+            thumb:
+              "https://unmedesign.co/wp-content/uploads/2025/10/wataru_brand_1.webp",
+            gmaps:
+              "https://maps.google.com/?cid=5148503094862680286&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQ",
+          },
+          {
+            name: "松山文創園區",
+            lat: 25.04384,
+            lng: 121.56064,
+            color: "#c9943a",
+            emoji: "🏭",
+            thumb:
+              "https://image.cdn-eztravel.com.tw/LKb4Vi1oiTZdzy8R8HykVpzw-8VT2sUwjdLdeFcaVuE/g:ce/aHR0cHM6Ly92YWNhdGlvbi5jZG4tZXp0cmF2ZWwuY29tLnR3L2ltZy9WRFIvVFAxXzEwMjMwNjg0MjUuanBn.jpg",
+            gmaps:
+              "https://maps.google.com/?cid=14423639308365593052&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQ",
+          },
+          {
+            name: "南向製菸工場",
+            lat: 25.04336,
+            lng: 121.56064,
+            color: "#c9943a",
+            note: "獵人快閃店",
+            emoji: "🃏",
+            thumb:
+              "https://thumbor.4gamers.com.tw/yES88XwtJh5a4SPjjKBTw_b9pl4=/adaptive-fit-in/1600x1600/filters:format(avif):quality(60):no_upscale()/https%3A%2F%2Fimg.4gamers.com.tw%2Fpuku-clone-version%2Fa84d35d33cfbe13dc85d25d36f54433c8c779438.jpg",
+            gmaps:
+              "https://maps.google.com/?cid=10694155011849103040&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQ",
+          },
+          {
+            name: "約翰紅茶公司",
+            lat: 25.0429,
+            lng: 121.56886,
+            color: "#4a7c58",
+            emoji: "🥤",
+            thumb:
+              "https://supertaste.tvbs.com.tw/_next/image?url=https%3A%2F%2Fcc.tvbs.com.tw%2Fimg%2Fprogram%2Fupload%2F2024%2F04%2F02%2F20240402171121-b838fd6b.jpg&w=1440&q=75",
+            gmaps:
+              "https://maps.google.com/?cid=11022974382125934509&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQ",
+          },
+          {
+            name: "新光三越 台北信義新天地A11",
+            lat: 25.0366,
+            lng: 121.56734,
+            color: "#c9943a",
+            note: "3f寶可夢中心、2f nomanual",
+            emoji: "🛍️",
+            thumb:
+              "https://pic.upmedia.mg/uploads/article/20210705174828742187.webp",
+            gmaps:
+              "https://maps.google.com/?cid=7686043979193190970&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQ",
+          },
+          {
+            name: "寶可夢中心台北",
+            lat: 25.03636,
+            lng: 121.56729,
+            color: "#c9943a",
+            note: "3f",
+            emoji: "⚡",
+            thumb:
+              "https://img.4gamers.com.tw/ckfinder/files/Elvis/News/2023-12/Pokemon-Center-Taipei/01.jpg",
+            gmaps:
+              "https://maps.google.com/?cid=7155513373612584878&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQ",
+          },
+          {
+            name: "DREAM PLAZA",
+            lat: 25.03963,
+            lng: 121.56523,
+            color: "#c9943a",
+            note: "星巴克旗艦店",
+            emoji: "☕",
+            thumb:
+              "https://ciaotw-com.sfo3.digitaloceanspaces.com/wp-content/uploads/2024/06/scimgxWaHPEc0WNL3.webp",
+            gmaps:
+              "https://maps.google.com/?cid=18210003131137560258&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQ",
+          },
+          {
+            name: "春嶼spring 微風信義店",
+            lat: 25.04055,
+            lng: 121.56717,
+            color: "#b85a48",
+            note: "巴斯克",
+            emoji: "🍰",
+            thumb:
+              "https://breeze-assets.breeze.com.tw/shop/158b048fc10e30fc717094f2530b53a27988ffde.jpg?1755068592",
+            gmaps:
+              "https://maps.google.com/?cid=3674322750742799578&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQ",
+          },
+          {
+            name: "台北車站 機捷",
+            lat: 25.04882,
+            lng: 121.51375,
+            color: "#3d75a8",
+            time: "17:30",
+            emoji: "🚇",
+            thumb:
+              "https://www.colorencyc.com/_next/image?url=https%3A%2F%2Fcolor-matching.s3.ap-northeast-1.amazonaws.com%2Fcolor-image%2F%25E6%25A1%2583%25E5%259C%2592%25E6%258D%25B7%25E9%2581%258B%25EF%25BC%258C%25E6%25A8%2599%25E8%25AA%258C.jpg&w=1080&q=100",
+            gmaps:
+              "https://maps.google.com/?cid=4864371642337565845&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQ",
+          },
+          {
+            name: "A4 新莊副都心站",
+            lat: 25.05924,
+            lng: 121.44561,
+            color: "#3d75a8",
+            emoji: "🚇",
+            thumb:
+              "https://www.colorencyc.com/_next/image?url=https%3A%2F%2Fcolor-matching.s3.ap-northeast-1.amazonaws.com%2Fcolor-image%2F%25E6%25A1%2583%25E5%259C%2592%25E6%258D%25B7%25E9%2581%258B%25EF%25BC%258C%25E6%25A8%2599%25E8%25AA%258C.jpg&w=1080&q=100",
+            gmaps:
+              "https://maps.google.com/?cid=16294731855852567864&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQ",
+          },
+          {
+            name: "宏匯廣場",
+            lat: 25.05963,
+            lng: 121.44951,
+            color: "#3d75a8",
+            time: "19:00",
+            note: "演唱會",
+            emoji: "🎸",
+            thumb:
+              "https://meizi-chao-pub.8531.cn/2030590113178849282_1280px.jpg?width=1280&height=959",
+            gmaps:
+              "https://maps.google.com/?cid=7088283564144148378&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQ",
+          },
+        ],
+      };
+    </script>
+
+    <script>
+      (function () {
+        [
+          ["property", "og:title", CONFIG.title],
+          ["property", "og:description", CONFIG.ogDescription],
+          ["property", "og:type", "website"],
+          ["property", "og:image", CONFIG.ogImage],
+          ["property", "og:image:width", "1200"],
+          ["property", "og:image:height", "630"],
+          ["name", "twitter:card", "summary_large_image"],
+          ["name", "twitter:title", CONFIG.title],
+          ["name", "twitter:description", CONFIG.ogDescription],
+          ["name", "twitter:image", CONFIG.ogImage],
+        ].forEach(function (m) {
+          var el = document.createElement("meta");
+          el.setAttribute(m[0], m[1]);
+          el.setAttribute("content", m[2]);
+          document.head.appendChild(el);
+        });
+        document.write("<title>" + CONFIG.title + "</title>");
+      })();
+    </script>
 
     <link
       href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Bebas+Neue&display=swap"
@@ -41,20 +213,18 @@
       rel="stylesheet"
       href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
     />
+
     <style>
       :root {
         --bg: #f8f6f2;
-        --surface: #ffffff;
+        --surface: #fff;
         --border: #e8e4de;
         --hover: #f5f3ef;
         --active-bg: #fef9ef;
-        --active-bd: #d4a847;
         --text: #1a1a1a;
-        --sub: #888;
+        --sub: #999;
+        --note: #b0a898;
         --gold: #c9943a;
-        --green: #4a7c58;
-        --red: #b85a48;
-        --blue: #3d75a8;
         --line: #ede9e2;
       }
 
@@ -74,7 +244,6 @@
         min-height: 100%;
       }
 
-      /* ── HEADER ── */
       header {
         background: var(--surface);
         border-bottom: 1px solid var(--border);
@@ -93,7 +262,6 @@
         font-size: 24px;
         letter-spacing: 3px;
         line-height: 1;
-        color: var(--text);
       }
       .logo em {
         color: var(--gold);
@@ -107,6 +275,9 @@
         border-radius: 8px;
         overflow: hidden;
       }
+      .toggle.hidden {
+        display: none;
+      }
       .tbtn {
         padding: 6px 14px;
         border: none;
@@ -115,10 +286,10 @@
         font-family: inherit;
         color: var(--sub);
         cursor: pointer;
-        transition: all 0.18s;
-        display: flex;
-        align-items: center;
-        gap: 4px;
+        transition:
+          background 0.18s,
+          color 0.18s;
+        white-space: nowrap;
       }
       .tbtn + .tbtn {
         border-left: 1px solid var(--border);
@@ -128,25 +299,16 @@
         color: var(--text);
         font-weight: 600;
       }
-      .tbtn.rain.active {
-        background: #e8f2fb;
-        color: #2d6fa3;
-      }
 
-      /* ── RAIN NOTICE ── */
-      .rain-notice {
+      .notice-bar {
         display: none;
-        background: #e8f2fb;
-        border-bottom: 1px solid #c2daf0;
         padding: 8px 16px;
         font-size: 12px;
-        color: #2d6fa3;
       }
-      .rain-notice.show {
+      .notice-bar.show {
         display: block;
       }
 
-      /* ── MAP ── */
       .map-wrap {
         position: sticky;
         top: 52px;
@@ -162,7 +324,6 @@
         height: 100%;
       }
 
-      /* desktop: side by side */
       @media (min-width: 700px) {
         body {
           display: flex;
@@ -195,7 +356,6 @@
         }
       }
 
-      /* ── LIST ── */
       .list-col {
         background: var(--surface);
       }
@@ -227,11 +387,15 @@
         background: var(--gold);
       }
 
-      .num-col {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
+      /* num-wrap 撐滿列高，v-line 絕對定位貫穿，圓點 flex 置中不受影響 */
+      .num-wrap {
+        position: relative;
+        width: 26px;
         flex-shrink: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        align-self: stretch;
       }
       .num-dot {
         width: 26px;
@@ -244,36 +408,53 @@
         font-weight: 700;
         color: #fff;
         flex-shrink: 0;
+        position: relative;
+        z-index: 1;
         transition: transform 0.15s;
       }
       .stop-item.is-active .num-dot {
         transform: scale(1.12);
       }
       .v-line {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 50%;
+        transform: translateX(-50%);
         width: 1.5px;
-        height: 100%;
         background: var(--border);
-        margin-top: 4px;
-        flex: 1;
-        min-height: 8px;
+        z-index: 0;
       }
 
       .item-body {
         flex: 1;
         min-width: 0;
+        /* padding-top 由 JS 根據是否有 time 動態設定 */
       }
       .item-time {
         font-size: 11px;
         color: var(--sub);
         margin-bottom: 2px;
+        line-height: 1.4;
       }
       .item-name {
         font-size: 13px;
         font-weight: 500;
         line-height: 1.35;
-        color: var(--text);
+      }
+      .item-note {
+        font-size: 11px;
+        color: var(--note);
+        margin-top: 3px;
+        line-height: 1.4;
       }
 
+      /* 縮圖對齊：有 time 時下移補齊，沒有 time 時微調置中 */
+      .thumb,
+      .thumb-ph {
+        margin-top: 0;
+        /* 由 JS 動態加 style */
+      }
       .thumb {
         width: 48px;
         height: 48px;
@@ -295,7 +476,6 @@
         flex-shrink: 0;
       }
 
-      /* walk dots */
       .walk-row {
         display: flex;
         align-items: center;
@@ -311,12 +491,11 @@
         background: #ccc;
       }
 
-      /* leaflet popup */
       .leaflet-popup-content-wrapper {
         border-radius: 10px !important;
+        padding: 0 !important;
         box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12) !important;
         border: 1px solid var(--border) !important;
-        padding: 0 !important;
       }
       .leaflet-popup-content {
         margin: 0 !important;
@@ -327,9 +506,15 @@
       .popup-name {
         font-size: 13px;
         font-weight: 600;
-        color: #1a1a1a;
-        margin-bottom: 6px;
+        margin-bottom: 4px;
         font-family: "Noto Sans TC", sans-serif;
+      }
+      .popup-note {
+        font-size: 11px;
+        color: var(--note);
+        margin-bottom: 8px;
+        font-family: "Noto Sans TC", sans-serif;
+        line-height: 1.4;
       }
       .popup-link {
         display: inline-flex;
@@ -352,261 +537,125 @@
       }
     </style>
   </head>
+
   <body>
     <header>
-      <div class="logo"><em>03</em>06</div>
-      <div class="toggle">
-        <button
-          class="tbtn active"
-          id="btn-sunny"
-          onclick="setWeather('sunny')"
-        >
-          ☀ 晴天
-        </button>
-        <button class="tbtn rain" id="btn-rain" onclick="setWeather('rain')">
-          ⛆ 雨天
-        </button>
-      </div>
+      <div class="logo" id="logoEl"></div>
+      <div class="toggle" id="modeToggle"></div>
     </header>
+    <div class="notice-bar" id="noticeBar"></div>
 
-    <div class="rain-notice" id="rainNotice">
-      ☔ 雨天版 — 直接 18:00 赤神豬排集合
-    </div>
-
-    <!-- mobile: map is here (sticky below header); desktop: inside .content -->
     <div class="content">
-      <div class="map-wrap">
-        <div id="map"></div>
-      </div>
-
-      <div class="list-col" id="listCol">
-        <!-- 1 -->
-        <div class="stop-item" id="si-0" onclick="focusStop(0)">
-          <div class="num-col">
-            <div class="num-dot" style="background: #c9943a">1</div>
-            <div class="v-line"></div>
-          </div>
-          <div class="item-body">
-            <div class="item-time">17:00</div>
-            <div class="item-name">捷運台電大樓站 3號出口</div>
-          </div>
-          <img
-            class="thumb"
-            src="https://lh3.googleusercontent.com/place-photos/AL8-SNG0y0UcCU8D9PiBNp1o6BLTfeNsP4bTR4C4hpjmXl2hgLRNi7D0nxpbZFpvxxZYfWhmenRytaCpoFdDn4UfgjhIzVoFNf6a3g5lSFnFQM7QiwWXr0MWcZNnHqp3sNR3HTi-9sLMH2s2w2_rFTM=s400-w400-h300"
-            alt=""
-            onerror="this.outerHTML = '<div class=thumb-ph>🚇</div>'"
-          />
-        </div>
-        <div class="walk-row" id="ws-0">
-          <div class="wdot"></div>
-          <div class="wdot"></div>
-          <div class="wdot"></div>
-        </div>
-
-        <!-- 2 -->
-        <div class="stop-item" id="si-1" onclick="focusStop(1)">
-          <div class="num-col">
-            <div class="num-dot" style="background: #4a7c58">2</div>
-            <div class="v-line"></div>
-          </div>
-          <div class="item-body">
-            <div class="item-name">古亭河濱公園花海區</div>
-          </div>
-          <img
-            class="thumb"
-            src="https://lh3.googleusercontent.com/place-photos/AL8-SNGEUQwYDQdRMnTHoChn2IhDrVqUSwSPBEUqPz2ZodH468dEHm2r1m28zsS-mlYy013OU0XIrbtJhFg0Dosaonb9hb22GuSJwnDm-cw-BlshF9yLJ_PXOzVDaKCFPD0XqTH4zrKr2qSlhqkWffs=s400-w400-h300"
-            alt=""
-            onerror="this.outerHTML = '<div class=thumb-ph>🌸</div>'"
-          />
-        </div>
-        <div class="walk-row" id="ws-1">
-          <div class="wdot"></div>
-          <div class="wdot"></div>
-          <div class="wdot"></div>
-        </div>
-
-        <!-- 3 -->
-        <div class="stop-item" id="si-2" onclick="focusStop(2)">
-          <div class="num-col">
-            <div class="num-dot" style="background: #b85a48">3</div>
-            <div class="v-line"></div>
-          </div>
-          <div class="item-body">
-            <div class="item-time">18:00</div>
-            <div class="item-name">赤神豬排</div>
-          </div>
-          <img
-            class="thumb"
-            src="https://lh3.googleusercontent.com/place-photos/AL8-SNFvV4RtoySvirMqlCHlahg8kKqEIY8zu_4SvHx9iSg0HyF9_snJDAYFNTFfBOnrSBJODjEcPvdCOQDi312m10aK3j46yeIRcNmnqpTsfoR6_3eKl2rhuHBcsPbbW9zNOd7AGpT1-OB0MtxVWIw=s400-w400-h300"
-            alt=""
-            onerror="this.outerHTML = '<div class=thumb-ph>🍱</div>'"
-          />
-        </div>
-        <div class="walk-row">
-          <div class="wdot"></div>
-          <div class="wdot"></div>
-          <div class="wdot"></div>
-        </div>
-
-        <!-- 4 -->
-        <div class="stop-item" id="si-3" onclick="focusStop(3)">
-          <div class="num-col">
-            <div class="num-dot" style="background: #4a7c58">4</div>
-            <div class="v-line"></div>
-          </div>
-          <div class="item-body">
-            <div class="item-name">椰林大道</div>
-          </div>
-          <img
-            class="thumb"
-            src="https://lh3.googleusercontent.com/place-photos/AL8-SNGiDDA6psCeQkAyiuNiWHiToAIhyMsLi5KkB7cUnqdzLBR6GQNdCobeItP13Ll4vySoNMrETRm3FHQk4qHkUyrrPbbXPFSNOryKttM2I9la9yhs1dyJZx1bQ1FUavA0WXIJnqjsxIji_9_YATk=s400-w400-h300"
-            alt=""
-            onerror="this.outerHTML = '<div class=thumb-ph>🌴</div>'"
-          />
-        </div>
-        <div class="walk-row">
-          <div class="wdot"></div>
-          <div class="wdot"></div>
-          <div class="wdot"></div>
-        </div>
-
-        <!-- 5 -->
-        <div class="stop-item" id="si-4" onclick="focusStop(4)">
-          <div class="num-col">
-            <div class="num-dot" style="background: #4a7c58">5</div>
-            <div class="v-line"></div>
-          </div>
-          <div class="item-body">
-            <div class="item-name">醉月湖</div>
-          </div>
-          <img
-            class="thumb"
-            src="https://lh3.googleusercontent.com/place-photos/AL8-SNFOvgshn4Bl87CLsbd_GUDtGjA0VoeaZkBbvhfUMLYJqTrY-2GVtJc5v8SHBSQVocremu_5kSTOkLTt7X-m92ahOYJ3VqI6pSXyFIMKWqJ3a_xFyYyINIoZa8SzUJY1UrWwRknnYsqopQN9dQ=s400-w400-h300"
-            alt=""
-            onerror="this.outerHTML = '<div class=thumb-ph>🌙</div>'"
-          />
-        </div>
-        <div class="walk-row">
-          <div class="wdot"></div>
-          <div class="wdot"></div>
-          <div class="wdot"></div>
-        </div>
-
-        <!-- 6 -->
-        <div class="stop-item" id="si-5" onclick="focusStop(5)">
-          <div class="num-col">
-            <div class="num-dot" style="background: #4a7c58">6</div>
-            <div class="v-line"></div>
-          </div>
-          <div class="item-body">
-            <div class="item-name">118 巷</div>
-          </div>
-          <img
-            class="thumb"
-            src="https://cdn2.ettoday.net/images/7129/d7129534.jpg"
-            alt=""
-            onerror="
-              this.outerHTML = '&lt;div class=thumb-ph&gt;🏮&lt;/div&gt;'
-            "
-          />
-        </div>
-        <div class="walk-row">
-          <div class="wdot"></div>
-          <div class="wdot"></div>
-          <div class="wdot"></div>
-        </div>
-
-        <!-- 7 -->
-        <div class="stop-item" id="si-6" onclick="focusStop(6)">
-          <div class="num-col">
-            <div class="num-dot" style="background: #3d75a8">7</div>
-          </div>
-          <div class="item-body">
-            <div class="item-name">捷運科技大樓站</div>
-          </div>
-          <img
-            class="thumb"
-            src="https://lh3.googleusercontent.com/place-photos/AL8-SNEJxZLbLNSD-Vc2qr5gP6MY0KK9SERjuzYCQHZTGRc4cWO1jQavloVc-zX3CuodFT4rbYiuAgcDGhKEOsF9DFGFXD_YwKMqhUZduXntDuLkK0QeWhvNN3oc_DM5lnGLdLCK1oNgoUf91h9Ylg=s400-w400-h300"
-            alt=""
-            onerror="this.outerHTML = '<div class=thumb-ph>🚇</div>'"
-          />
-        </div>
-      </div>
-      <!-- /list-col -->
+      <div class="map-wrap"><div id="map"></div></div>
+      <div class="list-col" id="listCol"></div>
     </div>
-    <!-- /content -->
 
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
     <script>
-      var stops = [
-        {
-          lat: 25.02024,
-          lng: 121.52906,
-          name: "捷運台電大樓站 3號出口",
-          color: "#c9943a",
-          sunnyOnly: true,
-          gmaps: "https://maps.google.com/?cid=17216858964209581417",
-        },
-        {
-          lat: 25.01543,
-          lng: 121.52454,
-          name: "古亭河濱公園花海區",
-          color: "#4a7c58",
-          sunnyOnly: true,
-          gmaps: "https://maps.google.com/?cid=6154165324812557780",
-        },
-        {
-          lat: 25.01579,
-          lng: 121.53181,
-          name: "赤神豬排",
-          color: "#b85a48",
-          sunnyOnly: false,
-          gmaps: "https://maps.google.com/?cid=18391536299818017844",
-        },
-        {
-          lat: 25.01729,
-          lng: 121.53589,
-          name: "椰林大道",
-          color: "#4a7c58",
-          sunnyOnly: false,
-          gmaps: "https://maps.google.com/maps?q=椰林大道,台灣大學",
-        },
-        {
-          lat: 25.01972,
-          lng: 121.53785,
-          name: "醉月湖",
-          color: "#4a7c58",
-          sunnyOnly: false,
-          gmaps: "https://maps.google.com/?cid=12878560350139674215",
-        },
-        {
-          lat: 25.02327,
-          lng: 121.54285,
-          name: "118 巷",
-          color: "#4a7c58",
-          sunnyOnly: false,
-          gmaps:
-            "https://maps.google.com/maps?q=和平東路二段118巷,台北市大安區",
-        },
-        {
-          lat: 25.02608,
-          lng: 121.54346,
-          name: "捷運科技大樓站",
-          color: "#3d75a8",
-          sunnyOnly: false,
-          gmaps: "https://maps.google.com/?cid=11358218630610390993",
-        },
-      ];
+      /* ── Logo ─────────────────────────────────────── */
+      (function () {
+        var logo = document.getElementById("logoEl");
+        var t = CONFIG.title,
+          a = CONFIG.titleAccent || "";
+        logo.innerHTML =
+          a && t.startsWith(a) ? "<em>" + a + "</em>" + t.slice(a.length) : t;
+      })();
 
-      var currentMode = "sunny";
+      /* ── Mode toggle ──────────────────────────────── */
+      var currentModeKey = CONFIG.modes[0].key;
+
+      (function () {
+        var toggle = document.getElementById("modeToggle");
+        if (CONFIG.modes.length <= 1) {
+          toggle.classList.add("hidden");
+          return;
+        }
+        CONFIG.modes.forEach(function (m, i) {
+          var btn = document.createElement("button");
+          btn.className = "tbtn" + (i === 0 ? " active" : "");
+          btn.id = "mbtn-" + m.key;
+          btn.textContent = m.label;
+          btn.onclick = function () {
+            setMode(m.key);
+          };
+          toggle.appendChild(btn);
+        });
+      })();
+
+      /* ── 建立景點列表 ─────────────────────────────── */
+      /*
+       * 對齊規則：
+       *   num-dot 的視覺中心應對齊 item-name 的文字基線中心。
+       *   item-name 距離 item-body 頂部的距離 =
+       *     有 time → item-time 行高(11px * 1.4 ≈ 15.4px) + margin-bottom(2px) ≈ 17px
+       *     無 time → 0px
+       *   num-dot 本身高 26px，中心在 13px 處。
+       *   item-name 行高 13px * 1.35 ≈ 17.5px，中心在 ~9px 處。
+       *   因此 num-col 的 padding-top：
+       *     有 time → 17px（讓圓點跟名稱第一行視覺對齊）
+       *     無 time → 0px
+       *   縮圖也需要同樣的 margin-top 才能跟名稱欄頂端齊平。
+       */
+      (function () {
+        var col = document.getElementById("listCol");
+        var html = "";
+        CONFIG.stops.forEach(function (s, i) {
+          var isLast = i === CONFIG.stops.length - 1;
+          var hasTime = !!s.time;
+
+          var thumbHtml = s.thumb
+            ? '<img class="thumb" src="' +
+              s.thumb +
+              '" alt=""' +
+              " onerror=\"this.outerHTML='<div class=thumb-ph>" +
+              (s.emoji || "📍") +
+              "</div>'\" />"
+            : '<div class="thumb-ph">' + (s.emoji || "📍") + "</div>";
+
+          html +=
+            '<div class="stop-item" id="si-' +
+            i +
+            '" onclick="focusStop(' +
+            i +
+            ')">' +
+            '<div class="num-wrap">' +
+            (isLast ? "" : '<div class="v-line"></div>') +
+            '<div class="num-dot" style="background:' +
+            s.color +
+            '">' +
+            (i + 1) +
+            "</div>" +
+            "</div>" +
+            '<div class="item-body">' +
+            (hasTime ? '<div class="item-time">' + s.time + "</div>" : "") +
+            '<div class="item-name">' +
+            s.name +
+            "</div>" +
+            (s.note ? '<div class="item-note">' + s.note + "</div>" : "") +
+            "</div>" +
+            thumbHtml +
+            "</div>";
+
+          if (!isLast) {
+            html +=
+              '<div class="walk-row" id="ws-' +
+              i +
+              '">' +
+              '<div class="wdot"></div><div class="wdot"></div><div class="wdot"></div>' +
+              "</div>";
+          }
+        });
+        col.innerHTML = html;
+      })();
+
+      /* ── Map ─────────────────────────────────────── */
       var activeIdx = -1;
       var markers = [];
 
-      var map = L.map("map", {
-        zoomControl: true,
-        scrollWheelZoom: true,
-      }).setView([25.02, 121.534], 14);
-
+      var map = L.map("map", { scrollWheelZoom: true }).setView(
+        CONFIG.mapCenter,
+        CONFIG.mapZoom,
+      );
       L.tileLayer(
         "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
         {
@@ -618,18 +667,39 @@
       var markerLayer = L.layerGroup().addTo(map);
       var lineLayer = L.layerGroup().addTo(map);
 
+      function getModeConfig(key) {
+        return (
+          CONFIG.modes.find(function (m) {
+            return m.key === key;
+          }) || CONFIG.modes[0]
+        );
+      }
+
+      function isStopVisible(s, modeKey) {
+        return (
+          !s.showIn || s.showIn.length === 0 || s.showIn.indexOf(modeKey) !== -1
+        );
+      }
+
+      function visibleStops(modeKey) {
+        return CONFIG.stops.reduce(function (acc, s, i) {
+          if (isStopVisible(s, modeKey)) acc.push({ stop: s, idx: i });
+          return acc;
+        }, []);
+      }
+
       function makeIcon(label, color, isActive) {
-        var s = isActive ? 30 : 24;
+        var sz = isActive ? 30 : 24;
         var shadow = isActive
-          ? "0 0 0 3px " + color + "40, 0 2px 8px rgba(0,0,0,.2)"
+          ? "0 0 0 3px " + color + "40,0 2px 8px rgba(0,0,0,.2)"
           : "0 1px 5px rgba(0,0,0,.2)";
         return L.divIcon({
           className: "",
           html:
             '<div style="width:' +
-            s +
+            sz +
             "px;height:" +
-            s +
+            sz +
             "px;border-radius:50%;background:" +
             color +
             ";color:#fff;display:flex;align-items:center;justify-content:center;font-size:" +
@@ -639,30 +709,34 @@
             ';transition:all .2s;">' +
             label +
             "</div>",
-          iconSize: [s, s],
-          iconAnchor: [s / 2, s / 2],
+          iconSize: [sz, sz],
+          iconAnchor: [sz / 2, sz / 2],
         });
       }
 
-      function buildMarkers(mode) {
+      function buildMarkers(modeKey) {
         markerLayer.clearLayers();
         markers = [];
-        var n = 0;
-        stops.forEach(function (s, i) {
-          if (mode !== "sunny" && s.sunnyOnly) return;
-          n++;
-          var isActive = i === activeIdx;
+        visibleStops(modeKey).forEach(function (item, n) {
+          var s = item.stop,
+            i = item.idx;
+          var noteHtml = s.note
+            ? '<div class="popup-note">' + s.note + "</div>"
+            : "";
+          var mapsBtn = s.gmaps
+            ? '<a class="popup-link" href="' +
+              s.gmaps +
+              '" target="_blank">↗ Google Maps</a>'
+            : "";
           var m = L.marker([s.lat, s.lng], {
-            icon: makeIcon(String(n), s.color, isActive),
+            icon: makeIcon(String(n + 1), s.color, i === activeIdx),
           })
             .bindPopup(
-              '<div class="popup-inner">' +
-                '<div class="popup-name">' +
+              '<div class="popup-inner"><div class="popup-name">' +
                 s.name +
                 "</div>" +
-                '<a class="popup-link" href="' +
-                s.gmaps +
-                '" target="_blank">↗ Google Maps</a>' +
+                noteHtml +
+                mapsBtn +
                 "</div>",
               { closeButton: false, offset: [0, -4] },
             )
@@ -671,18 +745,14 @@
         });
       }
 
-      function buildLine(mode) {
+      function buildLine(modeKey) {
         lineLayer.clearLayers();
-        var coords = stops
-          .filter(function (s) {
-            return mode === "sunny" || !s.sunnyOnly;
-          })
-          .map(function (s) {
-            return [s.lat, s.lng];
-          });
+        var coords = visibleStops(modeKey).map(function (item) {
+          return [item.stop.lat, item.stop.lng];
+        });
         if (coords.length > 1) {
           L.polyline(coords, {
-            color: mode === "sunny" ? "#c9943a" : "#3d75a8",
+            color: getModeConfig(modeKey).lineColor,
             weight: 2.5,
             opacity: 0.5,
             dashArray: "5 5",
@@ -691,68 +761,87 @@
         return coords;
       }
 
-      function renderMap(mode, fit) {
-        var coords = buildLine(mode);
-        buildMarkers(mode);
-        if (fit && coords.length) {
+      function renderMap(modeKey, fit) {
+        var coords = buildLine(modeKey);
+        buildMarkers(modeKey);
+        if (fit && coords.length)
           map.fitBounds(L.latLngBounds(coords), { padding: [40, 40] });
-        }
       }
 
-      renderMap("sunny", true);
+      renderMap(currentModeKey, true);
 
+      /* ── Interactions ────────────────────────────── */
       function focusStop(idx) {
-        var s = stops[idx];
-        if (s.sunnyOnly && currentMode === "rain") return;
+        if (!isStopVisible(CONFIG.stops[idx], currentModeKey)) return;
 
-        // deactivate old
         if (activeIdx >= 0) {
-          var el = document.getElementById("si-" + activeIdx);
-          if (el) el.classList.remove("is-active");
+          var prev = document.getElementById("si-" + activeIdx);
+          if (prev) prev.classList.remove("is-active");
         }
-
         activeIdx = idx;
         var el = document.getElementById("si-" + idx);
-        if (el) el.classList.add("is-active");
+        if (el) {
+          el.classList.add("is-active");
+          el.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        }
 
-        buildMarkers(currentMode);
-
-        // On mobile, scroll the stop row into view
-        if (el) el.scrollIntoView({ behavior: "smooth", block: "nearest" });
-
+        buildMarkers(currentModeKey);
+        var s = CONFIG.stops[idx];
         map.flyTo([s.lat, s.lng], 16, { duration: 0.7 });
         setTimeout(function () {
           if (markers[idx]) markers[idx].openPopup();
         }, 750);
       }
 
-      function setWeather(mode) {
-        currentMode = mode;
-        var isSunny = mode === "sunny";
-        document
-          .getElementById("btn-sunny")
-          .classList.toggle("active", isSunny);
-        document
-          .getElementById("btn-rain")
-          .classList.toggle("active", !isSunny);
-        document
-          .getElementById("rainNotice")
-          .classList.toggle("show", !isSunny);
+      function setMode(key) {
+        currentModeKey = key;
+        var mc = getModeConfig(key);
 
-        ["si-0", "ws-0", "si-1", "ws-1"].forEach(function (id) {
-          var el = document.getElementById(id);
-          if (el) el.style.display = isSunny ? "" : "none";
+        CONFIG.modes.forEach(function (m) {
+          var btn = document.getElementById("mbtn-" + m.key);
+          if (!btn) return;
+          var isActive = m.key === key;
+          btn.classList.toggle("active", isActive);
+          if (isActive && m.accent) {
+            btn.style.background = m.accent.bg;
+            btn.style.color = m.accent.text;
+            btn.style.fontWeight = "600";
+          } else if (isActive) {
+            btn.style.background = "var(--surface)";
+            btn.style.color = "var(--text)";
+            btn.style.fontWeight = "600";
+          } else {
+            btn.style.background = "";
+            btn.style.color = "";
+            btn.style.fontWeight = "";
+          }
         });
 
-        if (!isSunny && activeIdx < 2) {
-          if (activeIdx >= 0) {
-            var el = document.getElementById("si-" + activeIdx);
-            if (el) el.classList.remove("is-active");
-          }
+        var bar = document.getElementById("noticeBar");
+        if (mc.notice) {
+          bar.textContent = mc.notice;
+          bar.style.background = (mc.accent && mc.accent.bg) || "#f0f0f0";
+          bar.style.color = (mc.accent && mc.accent.text) || "#555";
+          bar.classList.add("show");
+        } else {
+          bar.classList.remove("show");
+        }
+
+        CONFIG.stops.forEach(function (s, i) {
+          var show = isStopVisible(s, key);
+          var si = document.getElementById("si-" + i);
+          var ws = document.getElementById("ws-" + i);
+          if (si) si.style.display = show ? "" : "none";
+          if (ws) ws.style.display = show ? "" : "none";
+        });
+
+        if (activeIdx >= 0 && !isStopVisible(CONFIG.stops[activeIdx], key)) {
+          var el = document.getElementById("si-" + activeIdx);
+          if (el) el.classList.remove("is-active");
           activeIdx = -1;
         }
 
-        renderMap(mode, true);
+        renderMap(key, true);
       }
     </script>
   </body>
